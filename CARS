@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luxury Drive — Coches de Lujo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Luxury Drive</h1>
+        <p class="tag">Experiencias sobre ruedas</p>
+      </div>
+      <nav class="nav">
+        <a href="#inventario">Inventario</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto" class="btn-primary">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h2>Conduce la excelencia</h2>
+          <p>Seleccionamos los coches más exclusivos del mercado para clientes que exigen lo mejor. Compra, financia o alquila el coche de tus sueños.</p>
+          <div class="actions">
+            <a href="#inventario" class="btn-secondary">Ver inventario</a>
+            <a href="#contacto" class="btn-outline">Solicitar asesoría</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="inventario" class="container inventory">
+      <h3>Inventario destacado</h3>
+      <p class="lead">Modelos exclusivos seleccionados por nuestros expertos.</p>
+      <div class="grid cars-grid">
+        <!-- Card 1 -->
+        <article class="car-card" data-model="Aston Martin DB11" data-price="250000" data-img="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b86f2a4f39b1b7b8b5d2dab8f2ea7c6">
+          <figure class="car-media" role="img" aria-label="Aston Martin DB11">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b86f2a4f39b1b7b8b5d2dab8f2ea7c6" alt="Aston Martin DB11"/>
+          </figure>
+          <div class="car-body">
+            <h4 class="car-title">Aston Martin DB11</h4>
+            <p class="car-sub">Coupe — 2021 — 450 CV</p>
+            <div class="car-meta">
+                <span class="price">€250,000</span>
+                <a class="btn-primary" href="#contacto">Solicitar info</a>
+              </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="car-card" data-model="Ferrari F8" data-price="320000" data-img="https://images.unsplash.com/photo-1602868903227-4b07c8d4b2a3?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=efe4a4b0f3f2a6b5f3b1b9b4a1c6d7e8">
+          <figure class="car-media" role="img" aria-label="Ferrari F8">
+            <img src="https://images.unsplash.com/photo-1602868903227-4b07c8d4b2a3?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=efe4a4b0f3f2a6b5f3b1b9b4a1c6d7e8" alt="Ferrari F8"/>
+          </figure>
+          <div class="car-body">
+            <h4 class="car-title">Ferrari F8</h4>
+            <p class="car-sub">Convertible — 2022 — 710 CV</p>
+            <div class="car-meta">
+              <span class="price">€320,000</span>
+              <a class="btn-primary" href="#contacto">Solicitar info</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="car-card" data-model="Rolls-Royce Ghost" data-price="410000" data-img="https://images.unsplash.com/photo-1563729784475-1c9f0f4b7a9a?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=cb9f7a8b5d4c3e2f1a0b9c8d7e6f5a4b">
+          <figure class="car-media" role="img" aria-label="Rolls-Royce Ghost">
+            <img src="https://images.unsplash.com/photo-1563729784475-1c9f0f4b7a9a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=cb9f7a8b5d4c3e2f1a0b9c8d7e6f5a4b" alt="Rolls-Royce Ghost"/>
+          </figure>
+          <div class="car-body">
+            <h4 class="car-title">Rolls-Royce Ghost</h4>
+            <p class="car-sub">Sedán — 2020 — 563 CV</p>
+            <div class="car-meta">
+              <span class="price">€410,000</span>
+              <a class="btn-primary" href="#contacto">Solicitar info</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="nosotros" class="container about">
+      <h3>Sobre nosotros</h3>
+      <p>Luxury Drive es una compañía familiar con más de 20 años en la venta y personalización de coches de alto lujo. Ofrecemos servicio personalizado, garantía extendida y opciones de financiación.</p>
+      <div class="highlights">
+        <div>
+          <h4>Selección premium</h4>
+          <p>Cada vehículo pasa por una inspección técnica y estética rigurosa.</p>
+        </div>
+        <div>
+          <h4>Asesoría privada</h4>
+          <p>Pruebas de conducción discretas y entrega a domicilio.</p>
+        </div>
+        <div>
+          <h4>Financiación</h4>
+          <p>Planes a medida y leasing para empresas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="container contacto">
+      <h3>Contacto</h3>
+      <p class="lead">¿Interesado en un coche? Completa el formulario y nuestro equipo te contactará.</p>
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" required placeholder="Tu nombre" />
+        </div>
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required placeholder="correo@ejemplo.com" />
+        </div>
+        <div class="form-row">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Dinos qué coche te interesa..."></textarea>
+        </div>
+        <div class="form-row form-actions">
+          <button type="submit" class="btn-primary">Enviar</button>
+          <button type="reset" class="btn-outline">Limpiar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Luxury Drive. Todos los derechos reservados.</p>
+      <p class="small">Dirección: Calle Falsa 123, Madrid · Tel: +34 600 000 000</p>
+    </div>
+  </footer>
+
+  <!-- Nota: versión sin JavaScript - interacciones por enlaces y formularios nativos -->
+</body>
+</html>
